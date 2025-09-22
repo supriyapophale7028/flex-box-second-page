@@ -1,0 +1,84 @@
+*{
+margin: 0;
+}
+
+body{
+  background: url('https://images.pexels.com/photos/15334607/pexels-photo-15334607/free-photo-of-clouds-at-sunset-over-mountains.jpeg')  no-repeat center center/cover;
+
+}
+
+.header{
+height: 100px;
+display: flex;
+justify-content: space-between;
+padding: 20px 140px;
+align-items: center;
+
+}
+
+.header-logo{
+color: white;
+
+
+}
+
+ .header-links a{
+text-decoration: none;
+color: white;
+border: 2px solid white;
+margin: 0;
+padding: 3px;
+ }
+.header-links{
+display: flex;
+gap: 10px;
+
+}
+.header-main{
+height: 700px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+
+.info h1{
+color: white;
+}
+
+ 
+.info p{
+  color: white;  
+  text-align: center;
+  margin: 10PX;
+}
+
+
+.buttons{
+display: flex;
+gap: 15px;
+margin-top: 10px;
+}
+
+
+.btn.primary{
+background: #1e90ff;
+border: none;
+color:white;
+
+
+}
+.btn.secondary{
+background: transparent;
+color: white;
+
+}
+.page-section{
+height: 70vh;
+
+}
+
+.info span{
+  color:  #1e90ff;
+}
